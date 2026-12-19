@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blacktrace-engine"
+version = "0.1.0"
+description = "Offline research prototype for explainable cyber threat campaign correlation"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+blacktrace = "blacktrace.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["blacktrace*"]
